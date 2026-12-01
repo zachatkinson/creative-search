@@ -25,11 +25,11 @@
 		"check": "npm run lint:js && npm run lint:css && npm run format:check && npm run test:js"
 	},
 	"devDependencies": {
-		"@axe-core/playwright": "^4.14.0",
-		"@playwright/test": "^1.64.1",
-		"@wordpress/env": "^12.0.0",
-		"@wordpress/scripts": "^37.0.0",
-		"vitest": "5.0.3"
+		"@axe-core/playwright": "^4.14.1",
+		"@playwright/test": "^1.65.1",
+		"@wordpress/env": "^12.2.0",
+		"@wordpress/scripts": "^37.2.0",
+		"vitest": "5.1.1"
 	},
 	"overrides": {
 		"qs": "^6.16.1",
